@@ -15,7 +15,7 @@ nav_order: 1
     <div class="band-body">
       <ul class="rows">
         <li>
-          <span class="k">France</span>
+          <span class="k">USA</span>
           <span class="v">
             <a href="https://www.sciencespo.fr/ecole-doctorale/sites/sciencespo.fr.ecole-doctorale/files/MastersThesis_JeanneSorin.pdf">Reading about Flood Risk in the News: Evidence from the Housing Market</a>
             <span>Best Master Thesis in Economics (2018/2019), Sciences Po Paris</span>
